@@ -8,4 +8,5 @@ References for Bayesian data assimilation and Bayesian inverse problems.
 * Monte Carlo Methods, Kalos & Whitlock, Wiley (2nd Edition)
 * Monte Carlo Methods, Hammersley & Handscomb, Springer (2nd Edition)
 
-## 
+## Machnine Learning
+* Gaussian processes for machine learning, Rasmussen & Williams, MIT Press, 2006. [E-Book](http://www.gaussianprocess.org/gpml/)
