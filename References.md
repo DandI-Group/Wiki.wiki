@@ -22,3 +22,6 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 
 ## Numerical SDE
 * Numerical Solution of Stochastic Differential Equations, Kloeden and Platen, Springer
+
+## Optimization
+* Numerical Optimization, Nocedal and Wright
