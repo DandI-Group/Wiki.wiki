@@ -10,3 +10,5 @@ References for Bayesian data assimilation and Bayesian inverse problems.
 
 ## Machnine Learning
 * Gaussian processes for machine learning, Rasmussen & Williams, MIT Press, 2006. [E-Book](http://www.gaussianprocess.org/gpml/)
+* Bayesian optimization for materials design, Frazier and Wang, 2015, Information Science for Materials Discovery and Design
+Volume 225 of the series Springer Series in Materials Science pp 45-75
