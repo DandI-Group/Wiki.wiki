@@ -5,3 +5,7 @@ References for Bayesian data assimilation and Bayesian inverse problems.
 * Art Owens notes, [Link to his notes](http://statweb.stanford.edu/~owen/mc/)
 * Sokal's lecture notes: [Link to his notes](http://www.stat.unc.edu/faculty/cji/Sokal.pdf)
 * Stochastic Tools in Mathematics and Science, Chorin & Hald, Springer (3rd edition)
+* Monte Carlo Methods, Kalos & Whitlock, Wiley (2nd Edition)
+* Monte Carlo Methods, Hammersley & Handscomb, Springer (2nd Edition)
+
+## 
