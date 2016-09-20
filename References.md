@@ -8,7 +8,17 @@ References for Bayesian data assimilation and Bayesian inverse problems.
 * Monte Carlo Methods, Kalos & Whitlock, Wiley (2nd Edition)
 * Monte Carlo Methods, Hammersley & Handscomb, Springer (2nd Edition)
 
-## Machnine Learning
+## Machine Learning
 * Gaussian processes for machine learning, Rasmussen & Williams, MIT Press, 2006. [E-Book](http://www.gaussianprocess.org/gpml/)
 * Bayesian optimization for materials design, Frazier and Wang, 2015, Information Science for Materials Discovery and Design
 Volume 225 of the series Springer Series in Materials Science pp 45-75
+
+## Data assimilation
+* Probabilistic Forecasting and Bayesian Data Assimilation, S.Reich, 2015,Cambridge University Press
+* Data Assimilation: a mathematical introduction, K. Law, A. Stuart, K. Zygalakis, Springer
+
+## Inverse problems
+*Inverse Problem Theory and Methods for Paramter Estimation, A. Tarantola, SIAM
+
+## Numerical SDE
+* Numerical Solution of Stochastic Differential Equations, Kloeden and Platen, Springer
