@@ -18,7 +18,7 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 * Data Assimilation: a mathematical introduction, K. Law, A. Stuart, K. Zygalakis, Springer
 
 ## Inverse problems
-*Inverse Problem Theory and Methods for Paramter Estimation, A. Tarantola, SIAM
+* Inverse Problem Theory and Methods for Paramter Estimation, A. Tarantola, SIAM
 
 ## Numerical SDE
 * Numerical Solution of Stochastic Differential Equations, Kloeden and Platen, Springer
