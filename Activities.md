@@ -4,3 +4,5 @@
 * On a Thursday, leaving ENR2 at 5
 * Partake in "Geeks who drink" trivia night
 * Take photo
+* Tentatively: Thursday October 20th
+* Figure out bike situation 
