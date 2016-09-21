@@ -9,4 +9,5 @@ OR, 2016.
 
 ### Posters
 * T.M. Harty, A.T. Lorenzo, M. Morzfeld, W.F. Holmgren, A.D. Cronin, Improving satellite-derived irradiance estimates using sparse rooftop solar data and optimal interpolation, Arizona Student Energy Conference (AZSEC), 2016, *Winner of the best poster award* 
+
 Poster can be found [here](https://github.com/DandI-Group/References/blob/master/Posters/harty_azsec_2016.pdf)
