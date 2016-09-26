@@ -28,6 +28,6 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 
 ## Cloud modeling
 * Precipitation-generated oscillations in open cellular cloud fields, Feingold, Koren, Wang, Xue & Brewer, Nature, 2010
-*Adaptive behavior of marine cellular clouds, Koren & Feingold, Scientific Reports, 2013
+* Adaptive behavior of marine cellular clouds, Koren & Feingold, Scientific Reports, 2013
 * Aerosol-cloud-precipitation system as a predator-prey problem, Koren & Feingold, PNAS, 2011
 * A model of coupled oscillators applied to the aerosol-cloud-precipitation system, Feingold & Koren, Nonlinear Processes in Geophysics, 2013
