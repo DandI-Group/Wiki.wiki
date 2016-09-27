@@ -27,7 +27,7 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 * Numerical Optimization, Nocedal and Wright
 
 ## Cloud modeling
-* Precipitation-generated oscillations in open cellular cloud fields, Feingold, Koren, Wang, Xue & Brewer, Nature, 2010
-* Adaptive behavior of marine cellular clouds, Koren & Feingold, Scientific Reports, 2013
-* Aerosol-cloud-precipitation system as a predator-prey problem, Koren & Feingold, PNAS, 2011
-* A model of coupled oscillators applied to the aerosol-cloud-precipitation system, Feingold & Koren, Nonlinear Processes in Geophysics, 2013
+* Precipitation-generated oscillations in open cellular cloud fields, Feingold, Koren, Wang, Xue & Brewer, Nature, 2010 [link](http://www.nature.com/nature/journal/v466/n7308/full/nature09314.html)
+* Adaptive behavior of marine cellular clouds, Koren & Feingold, Scientific Reports, 2013 [link](http://www.nature.com/articles/srep02507)
+* Aerosol-cloud-precipitation system as a predator-prey problem, Koren & Feingold, PNAS, 2011 [link](http://www.pnas.org/content/108/30/12227.abstract)
+* A model of coupled oscillators applied to the aerosol-cloud-precipitation system, Feingold & Koren, Nonlinear Processes in Geophysics, 2013 [link](http://www.nonlin-processes-geophys.net/20/1011/2013/)
