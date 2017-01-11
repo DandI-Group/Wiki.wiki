@@ -42,4 +42,5 @@ To see everything conda is capable of checkout out http://conda.pydata.org/docs/
 # Useful Matlab packages
 * emcee: the MCMC hammer: affine invariant importance sampler  -  [matlab package](https://www.mathworks.com/matlabcentral/fileexchange/49820-ensemble-mcmc-sampler)
 
-
+## Latex templates
+* Andrew
