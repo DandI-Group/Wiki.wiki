@@ -1,4 +1,4 @@
-## Dragoon Brewery Bike Ride
+## Dragoon Brewery Bike Ride -- DONE
 * We will bicycle to the dragoon brewery
 * Meet in ENR2, gather families, get biking
 * On a Thursday, leaving ENR2 at 5
