@@ -34,4 +34,5 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 
 
 ## Ensemble Kalman filters
-* Travis
+* Efficient data assimilation for spatiotemporal chaos: A local ensemble transform Kalman filter, Hunt Kostelich & Szunyogh, Physica D, 2007 [link](http://www.sciencedirect.com/science/article/pii/S0167278906004647)
+* Ensemble Square Root Filters, Tippett, Anderson, Bishop, Hamill & Whitaker, Monthly Weather Review, 2003 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2003)131%3C1485:ESRF%3E2.0.CO;2)
