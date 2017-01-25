@@ -16,6 +16,7 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 ## Data assimilation
 * Probabilistic Forecasting and Bayesian Data Assimilation, S.Reich, 2015,Cambridge University Press
 * Data Assimilation: a mathematical introduction, K. Law, A. Stuart, K. Zygalakis, Springer
+* Atmospheric Modeling, Data Assimilation and Predictability, E. Kalnay, 2003, Cambridge University Press
 
 ## Inverse problems
 * Inverse Problem Theory and Methods for Paramter Estimation, A. Tarantola, SIAM
@@ -36,3 +37,4 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 ## Ensemble Kalman filters
 * Efficient data assimilation for spatiotemporal chaos: A local ensemble transform Kalman filter, Hunt Kostelich & Szunyogh, Physica D, 2007 [link](http://www.sciencedirect.com/science/article/pii/S0167278906004647)
 * Ensemble Square Root Filters, Tippett, Anderson, Bishop, Hamill & Whitaker, Monthly Weather Review, 2003 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2003)131%3C1485:ESRF%3E2.0.CO;2)
+* Analysis Scheme in the Ensemble Kalman Filter, Burgers, van Leeuwen & Evensen, Monthly Weather Review, 1998 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(1998)126%3C1719:ASITEK%3E2.0.CO%3B2)
