@@ -1,3 +1,9 @@
+## Iron Johns Brewery Happy Hour
+* Friday 2/24
+* Tamales presented by Spence
+* International Guest Peter Jan van Leeuwen
+
+
 ## Dragoon Brewery Bike Ride -- DONE
 * We will bicycle to the dragoon brewery
 * Meet in ENR2, gather families, get biking
