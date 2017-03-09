@@ -4,3 +4,6 @@
 * Graduate has XX "coins" in the pocket.
 * Adversaries post up on strategic places on the trail
 * When Graduate encounters Adversary, Adversary asks a question (hard). If Graduate answers correctly, Adversary becomes Friend and hikes together with Graduate. If Graduate answers incorrectly, Graduate has to spend 10 coins on Adversary and Adversary asks another question (medium). If Graduate answers correctly, Adversary becomes Friend and hikes together with Graduate. If Graduate answers incorrectly, Graduate has to spend 10 coins on Adversary and Adversary asks another question (easy). If Graduate answers correctly, Adversary becomes Friend and hikes together with Graduate. If Graduate answers incorrectly, Graduate has to spend 10 coins on Adversary and Adversary becomes Friend.
+* When Graduate and Friends arrive at the top of the mountain, Breakfast Facilitator will have breakfast ready for Graduate and Friends.
+* Number of coins remaining in Graduates pocket is counted and recorded on Hall-of-Fame-High-Score-Board.
+* For future realizations of this ritual: the number of questions asked is fixed by the current group size (2 graduates, 3 adversaries), meaning there will always be 3x3 = 9 questions (otherwise Hall-of-Fame-High-Score-Board is unfair)
