@@ -7,3 +7,4 @@
 * When Graduate and Friends arrive at the top of the mountain, Breakfast Facilitator will have breakfast ready for Graduate and Friends.
 * Number of coins remaining in Graduates pocket is counted and recorded on Hall-of-Fame-High-Score-Board.
 * For future realizations of this ritual: the number of questions asked is fixed by the current group size (2 graduates, 3 adversaries), meaning there will always be 3x3 = 9 questions per graduate (otherwise Hall-of-Fame-High-Score-Board is unfair)
+* What happens when number of Graduates exceeds the number of Adversaries remains to be an open question.
