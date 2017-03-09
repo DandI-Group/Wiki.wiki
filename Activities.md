@@ -1,3 +1,11 @@
+## De-comp-ression pre-grad bbq
+* Sunday 4/23, 2pm
+* Menu: Tacos!
+* Matti: beer, tortillas, salsa, chips, soda, taco fillings
+* Spencer: Jackfruit filling
+* Andrew: Carne asada
+* Travis: beans
+
 ## Iron Johns Brewery Happy Hour
 * Friday 2/24
 * Tamales presented by Spence
