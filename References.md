@@ -42,11 +42,13 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 * Efficient data assimilation for spatiotemporal chaos: A local ensemble transform Kalman filter, Hunt Kostelich & Szunyogh, Physica D, 2007 [link](http://www.sciencedirect.com/science/article/pii/S0167278906004647)
 * Adaptive sampling with the ensemble transform Kalman filter. Part I: Theoretical aspects, Bishop, C. H., Etherton, B. J., & Majumdar, S. J.,  Monthly weather review, 2001 [link] (http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2001)129%3C0420:ASWTET%3E2.0.CO;2)
 
-### General Square Root Filters
-* Ensemble Square Root Filters, Tippett, Anderson, Bishop, Hamill & Whitaker, Monthly Weather Review, 2003 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2003)131%3C1485:ESRF%3E2.0.CO;2)
-
 ### Ensemble Adjustment Kalman Filter
 * An ensemble adjustment Kalman filter for data assimilation, Anderson, J. L., Monthly Weather Review, 2001 [link] (http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2001)129%3C2884:AEAKFF%3E2.0.CO;2)
+
+
+### Square Root Filters
+* Ensemble Square Root Filters, Tippett, Anderson, Bishop, Hamill & Whitaker, Monthly Weather Review, 2003 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2003)131%3C1485:ESRF%3E2.0.CO;2)
+* A unification of ensemble square root Kalman filters, Nerger, L., Janjić, T., Schröter, J., & Hiller, W, Monthly Weather Review, 2012 [link] (http://journals.ametsoc.org/doi/abs/10.1175/MWR-D-11-00102.1)
 
 ## Numerical Weather Models (WRF)
 * Time-splitting methods for elastic models using forward time schemes, Wicker, L. J., & Skamarock, W. C., Monthly Weather Review, 2002 [link] (http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2002)130%3C2088:TSMFEM%3E2.0.CO;2)
