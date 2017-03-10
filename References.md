@@ -35,6 +35,14 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 
 
 ## Ensemble Kalman filters
+
+###Perturbed Observations
 * Analysis Scheme in the Ensemble Kalman Filter, Burgers, van Leeuwen & Evensen, Monthly Weather Review, 1998 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(1998)126%3C1719:ASITEK%3E2.0.CO%3B2)
+
+###Ensemble Transform Kalman Filter
 * Efficient data assimilation for spatiotemporal chaos: A local ensemble transform Kalman filter, Hunt Kostelich & Szunyogh, Physica D, 2007 [link](http://www.sciencedirect.com/science/article/pii/S0167278906004647)
+
+###General Square Root Filters
 * Ensemble Square Root Filters, Tippett, Anderson, Bishop, Hamill & Whitaker, Monthly Weather Review, 2003 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2003)131%3C1485:ESRF%3E2.0.CO;2)
+
+###Ensemble Adjustment Kalman Filter
