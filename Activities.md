@@ -5,6 +5,7 @@
 * Spencer: Jackfruit filling
 * Andrew: Carne asada
 * Travis: beans
+* Tony: jerk chicken
 
 ## Iron Johns Brewery Happy Hour
 * Friday 2/24
