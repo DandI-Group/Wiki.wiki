@@ -51,5 +51,5 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 * A unification of ensemble square root Kalman filters, Nerger, Janjić, Schröter & Hiller, Monthly Weather Review, 2012 [link](http://journals.ametsoc.org/doi/abs/10.1175/MWR-D-11-00102.1)
 
 ## Numerical Weather Models (WRF)
-* Time-splitting methods for elastic models using forward time schemes, Wicker & Skamarock, Monthly Weather Review, 2002 [link] (http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2002)130%3C2088:TSMFEM%3E2.0.CO;2)
+* Time-splitting methods for elastic models using forward time schemes, Wicker & Skamarock, Monthly Weather Review, 2002 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2002)130%3C2088:TSMFEM%3E2.0.CO;2)
 * A Description of the Advanced Research WRF Version 3, Skamarock and Coauthors, NCAR Tech. Note, 2008 [link](http://www2.mmm.ucar.edu/wrf/users/pub-doc.html)
