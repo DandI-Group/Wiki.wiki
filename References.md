@@ -40,16 +40,16 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 
 ### Ensemble Transform Kalman Filter
 * Efficient data assimilation for spatiotemporal chaos: A local ensemble transform Kalman filter, Hunt Kostelich & Szunyogh, Physica D, 2007 [link](http://www.sciencedirect.com/science/article/pii/S0167278906004647)
-* Adaptive sampling with the ensemble transform Kalman filter. Part I: Theoretical aspects, Bishop, Etherton & Majumdar,  Monthly weather review, 2001 [link] (http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2001)129%3C0420:ASWTET%3E2.0.CO;2)
+* Adaptive sampling with the ensemble transform Kalman filter. Part I: Theoretical aspects, Bishop, Etherton & Majumdar,  Monthly weather review, 2001 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2001)129%3C0420:ASWTET%3E2.0.CO;2)
 
 ### Ensemble Adjustment Kalman Filter
-* An ensemble adjustment Kalman filter for data assimilation, Anderson, Monthly Weather Review, 2001 [link] (http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2001)129%3C2884:AEAKFF%3E2.0.CO;2)
+* An ensemble adjustment Kalman filter for data assimilation, Anderson, Monthly Weather Review, 2001 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2001)129%3C2884:AEAKFF%3E2.0.CO;2)
 
 
 ### Square Root Filters
 * Ensemble Square Root Filters, Tippett, Anderson, Bishop, Hamill & Whitaker, Monthly Weather Review, 2003 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2003)131%3C1485:ESRF%3E2.0.CO;2)
-* A unification of ensemble square root Kalman filters, Nerger, Janjić, Schröter & Hiller, Monthly Weather Review, 2012 [link] (http://journals.ametsoc.org/doi/abs/10.1175/MWR-D-11-00102.1)
+* A unification of ensemble square root Kalman filters, Nerger, Janjić, Schröter & Hiller, Monthly Weather Review, 2012 [link](http://journals.ametsoc.org/doi/abs/10.1175/MWR-D-11-00102.1)
 
 ## Numerical Weather Models (WRF)
 * Time-splitting methods for elastic models using forward time schemes, Wicker & Skamarock, Monthly Weather Review, 2002 [link] (http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2002)130%3C2088:TSMFEM%3E2.0.CO;2)
-* A Description of the Advanced Research WRF Version 3, Skamarock and Coauthors, NCAR Tech. Note, 2008 [link] (http://www2.mmm.ucar.edu/wrf/users/pub-doc.html)
+* A Description of the Advanced Research WRF Version 3, Skamarock and Coauthors, NCAR Tech. Note, 2008 [link](http://www2.mmm.ucar.edu/wrf/users/pub-doc.html)
