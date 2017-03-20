@@ -55,4 +55,4 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 * A Description of the Advanced Research WRF Version 3, Skamarock and Coauthors, NCAR Tech. Note, 2008 [link](http://www2.mmm.ucar.edu/wrf/users/pub-doc.html)
 
 ## Multiple Importance Sampling
-* Generalized Multiple Importance Sampling Víctor Elvira, Luca Martino, David Luengo, Mónica F. Bugallo, 2015 [link] (https://arxiv.org/abs/1511.03095)
+* Generalized Multiple Importance Sampling Víctor Elvira, Luca Martino, David Luengo, Mónica F. Bugallo, 2015 [link](https://arxiv.org/abs/1511.03095)
