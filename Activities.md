@@ -4,7 +4,7 @@
 * Matti: beer, tortillas, salsa, chips, soda, taco fillings
 * Spencer: Jackfruit Carnitas and Veggie Fajitas
 * Andrew: Carne asada
-* Travis: beans
+* Travis: beans .... Homemade corn tortillas?  
 * Tony: jerk chicken
 
 ## Iron Johns Brewery Happy Hour
