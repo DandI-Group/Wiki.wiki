@@ -2,7 +2,7 @@
 * Sunday 4/23, 2pm
 * Menu: Tacos!
 * Matti: beer, tortillas, salsa, chips, soda, taco fillings
-* Spencer: Jackfruit filling
+* Spencer: Jackfruit Carnitas and Veggie Fajitas
 * Andrew: Carne asada
 * Travis: beans
 * Tony: jerk chicken
