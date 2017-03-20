@@ -53,3 +53,6 @@ Volume 225 of the series Springer Series in Materials Science pp 45-75
 ## Numerical Weather Models (WRF)
 * Time-splitting methods for elastic models using forward time schemes, Wicker & Skamarock, Monthly Weather Review, 2002 [link](http://journals.ametsoc.org/doi/abs/10.1175/1520-0493(2002)130%3C2088:TSMFEM%3E2.0.CO;2)
 * A Description of the Advanced Research WRF Version 3, Skamarock and Coauthors, NCAR Tech. Note, 2008 [link](http://www2.mmm.ucar.edu/wrf/users/pub-doc.html)
+
+## Multiple Importance Sampling
+* Generalized Multiple Importance Sampling Víctor Elvira, Luca Martino, David Luengo, Mónica F. Bugallo, 2015 [link] (https://arxiv.org/abs/1511.03095)
