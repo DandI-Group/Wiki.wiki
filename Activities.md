@@ -11,6 +11,7 @@
 * Tony: jerk chicken
 * Jesse: Guac
 * Location: 4301 East 7th Street
+* 14 people are coming
 
 ## Iron Johns Brewery Happy Hour -- DONE
 * Friday 2/24
