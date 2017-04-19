@@ -1,3 +1,6 @@
+## Thoughts for Fall 2017
+* Put Stuff here
+
 ## De-comp-ression pre-grad bbq
 * Sunday 4/23, 2pm
 * Menu: Tacos!
