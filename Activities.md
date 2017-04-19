@@ -6,9 +6,10 @@
 * Menu: Tacos!
 * Matti: beer, tortillas, salsa, chips, soda, taco fillings
 * Spencer: Jackfruit Carnitas and Veggie Fajitas
-* Andrew: Carne asada
+* Andrew: Calabacitas
 * Travis: beans .... Homemade corn tortillas?  
 * Tony: jerk chicken
+* Jesse: Guac
 
 ## Iron Johns Brewery Happy Hour -- DONE
 * Friday 2/24
