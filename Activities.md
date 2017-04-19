@@ -7,7 +7,7 @@
 * Travis: beans .... Homemade corn tortillas?  
 * Tony: jerk chicken
 
-## Iron Johns Brewery Happy Hour
+## Iron Johns Brewery Happy Hour -- DONE
 * Friday 2/24
 * Tamales presented by Spence
 * International Guest Peter Jan van Leeuwen
