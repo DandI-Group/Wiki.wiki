@@ -7,9 +7,10 @@
 * Matti: beer, tortillas, salsa, chips, soda, taco fillings
 * Spencer: Jackfruit Carnitas and Veggie Fajitas
 * Andrew: Calabacitas
-* Travis: beans .... Homemade corn tortillas?  
+* Travis: beans   
 * Tony: jerk chicken
 * Jesse: Guac
+* Location: 4301 East 7th Street
 
 ## Iron Johns Brewery Happy Hour -- DONE
 * Friday 2/24
