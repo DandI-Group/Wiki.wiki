@@ -1,4 +1,4 @@
-# Statistics
+## Statistics
 * Average: 7.75 / 10
 * Standard deviation: 1.06
 * Sample size: 2
