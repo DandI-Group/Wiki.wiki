@@ -1,4 +1,11 @@
-# Rules (to be iterated and agreed upon)
+# THE AGREED UPON RITUAL
+* Meet in Prof. Morzfeld's house
+* Make, cook and eat Tacos
+* Engrave a design of your choice on a wooden pallet while drinking a beverage of your choice, provided by Prof. Morzfeld, out of a Stein, provided by Tony
+
+
+## A game that did not make it...
+### Rules (to be iterated and agreed upon)
 * Graduate gets dropped off at bottom of A-Mountain
 * Graduate hikes up the trail (not just the street)
 * Graduate has 10 coins in a pocket.
