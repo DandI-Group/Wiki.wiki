@@ -1,5 +1,5 @@
 ## Thoughts for Fall 2017
-* Put Stuff here
+* Agreement: meet more regularly, give more talks, discuss and read papers together
 
 ## De-comp-ression pre-grad bbq
 * Sunday 4/23, 2pm
